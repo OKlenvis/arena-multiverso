@@ -1,0 +1,300 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #f8fafc;
+  min-height: 100vh;
+}
+
+.topo {
+  background: linear-gradient(135deg, #1e1b4b, #312e81);
+  padding: 2rem 1rem;
+  text-align: center;
+  border-bottom: 2px solid #4f46e5;
+}
+
+.topo h1 {
+  font-size: 2rem;
+  margin-bottom: 0.4rem;
+}
+
+.topo p {
+  color: #cbd5e1;
+  margin-bottom: 1.2rem;
+}
+
+.abas {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+}
+
+.aba {
+  background: #1e293b;
+  color: #e2e8f0;
+  border: 1px solid #475569;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.aba.ativa, .aba:hover {
+  background: #4f46e5;
+  border-color: #6366f1;
+  color: #fff;
+}
+
+.container {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.secao {
+  display: none;
+}
+
+.secao.ativa {
+  display: block;
+}
+
+/* Arena de Duelo */
+.arena-duelo {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 1.2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.subtexto {
+  color: #94a3b8;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.slots-duelo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.slot-card {
+  background: #0f172a;
+  border: 2px dashed #475569;
+  border-radius: 10px;
+  padding: 1rem;
+  width: 240px;
+  min-height: 110px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.slot-card.preenchido {
+  border-style: solid;
+  border-color: #6366f1;
+}
+
+.vs-badge {
+  font-weight: 900;
+  font-size: 1.4rem;
+  color: #f59e0b;
+}
+
+.resultado-duelo {
+  margin-top: 1rem;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+/* Filtros */
+.controles {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.controles input, .controles select {
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.controles input {
+  flex: 1;
+  min-width: 240px;
+}
+
+.status {
+  text-align: center;
+  color: #94a3b8;
+  margin-bottom: 1rem;
+}
+
+/* Grid de Cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.2rem;
+}
+
+.card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: #6366f1;
+}
+
+.card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  background: #0f172a;
+}
+
+.card-corpo {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  flex: 1;
+}
+
+.badge-editora {
+  font-size: 0.75rem;
+  background: #312e81;
+  color: #c7d2fe;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  align-self: flex-start;
+}
+
+.stats {
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  margin: 0.4rem 0;
+  line-height: 1.4;
+}
+
+.btn-duelo, .btn-primario {
+  margin-top: auto;
+  background: #4f46e5;
+  color: #fff;
+  border: none;
+  padding: 0.6rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-duelo:hover, .btn-primario:hover {
+  background: #4338ca;
+}
+
+/* Quiz */
+.quiz-box {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 14px;
+  padding: 1.5rem;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.quiz-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.2rem;
+}
+
+.placar {
+  background: #0f172a;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #4f46e5;
+}
+
+.quiz-imagem-wrap img {
+  width: 180px;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #475569;
+  transition: filter 0.4s;
+}
+
+.silhueta {
+  filter: brightness(0) invert(0.15);
+}
+
+.quiz-dicas {
+  margin: 1rem 0;
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.quiz-opcoes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.7rem;
+  margin-top: 1rem;
+}
+
+.opcao-btn {
+  background: #0f172a;
+  color: #f8fafc;
+  border: 1px solid #475569;
+  padding: 0.75rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.opcao-btn:hover:not(:disabled) {
+  border-color: #6366f1;
+}
+
+.opcao-btn.correta {
+  background: #166534;
+  border-color: #22c55e;
+}
+
+.opcao-btn.errada {
+  background: #991b1b;
+  border-color: #ef4444;
+}
+
+.quiz-feedback {
+  margin: 1rem 0;
+  font-weight: bold;
+}
+
+.oculto {
+  display: none;
+}

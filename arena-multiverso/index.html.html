@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arena Multiverso | Marvel & DC</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topo">
+    <h1>⚡ Arena Multiverso</h1>
+    <p>Explore heróis e vilões da Marvel e DC, compare poderes ou teste seus conhecimentos!</p>
+    <nav class="abas">
+      <button class="aba ativa" data-aba="catalogo">Catálogo & Duelo</button>
+      <button class="aba" data-aba="quiz">Quiz de Heróis</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- ABA 1: CATÁLOGO E DUELO -->
+    <section id="sec-catalogo" class="secao ativa">
+      <div class="arena-duelo">
+        <h2>⚔️ Arena de Duelo</h2>
+        <p class="subtexto">Clique em "Selecionar para Duelo" nos cards abaixo para comparar dois personagens.</p>
+        <div class="slots-duelo">
+          <div id="slot-1" class="slot-card vazio">Lutador 1 (vazio)</div>
+          <div class="vs-badge">VS</div>
+          <div id="slot-2" class="slot-card vazio">Lutador 2 (vazio)</div>
+        </div>
+        <div id="resultado-duelo" class="resultado-duelo"></div>
+      </div>
+
+      <div class="controles">
+        <input type="text" id="campo-busca" placeholder="Buscar personagem (ex: Batman, Spider-Man, Raven)..." />
+        <select id="filtro-editora">
+          <option value="todos">Todas as Editoras</option>
+          <option value="Marvel Comics">Marvel Comics</option>
+          <option value="DC Comics">DC Comics</option>
+        </select>
+      </div>
+
+      <p id="status-carregamento" class="status">Carregando personagens da API...</p>
+      <div id="grid-personagens" class="grid"></div>
+    </section>
+
+    <!-- ABA 2: QUIZ INTERATIVO -->
+    <section id="sec-quiz" class="secao">
+      <div class="quiz-box">
+        <div class="quiz-header">
+          <h2>🎯 Quem é esse Personagem?</h2>
+          <span class="placar">Pontuação: <strong id="pontuacao">0</strong></span>
+        </div>
+
+        <div id="quiz-conteudo">
+          <div class="quiz-imagem-wrap">
+            <img id="quiz-img" src="" alt="Personagem misterioso" class="silhueta" />
+          </div>
+          <div id="quiz-dicas" class="quiz-dicas"></div>
+          <div id="quiz-opcoes" class="quiz-opcoes"></div>
+          <p id="quiz-feedback" class="quiz-feedback"></p>
+          <button id="btn-proxima" class="btn-primario oculto">Próximo Personagem ➡️</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
